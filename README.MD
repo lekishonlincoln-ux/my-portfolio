@@ -55,9 +55,14 @@ to write basically html + css in the same script
   1.Create the project repo. on github
   2.One time credential management command to make our termminal identify us
   
-  Connection to the remote origin git remote https://github.com/lekishonlincoln-ux/my-portfolio.git
+  Connection to the remote origin git remote  
   5.Check the files status
   red: files are not ready
   green: files are okay
   git add . - track all files
   git ADD LAYOUT HTML
+
+  7.Commit stage
+  git commit -m ""write a commit message"
+  Push the project : uploading the current project to github ensure you have token
+  git push -u origin master - here master references a branch
